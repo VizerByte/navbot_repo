@@ -1,4 +1,6 @@
+HEAD
 max_speed=1.0
+feature/outdoor
 battery_alert=15
 lidar_timeout=5
 indoor_speed=0.5
