@@ -4,3 +4,4 @@ feature/outdoor
 battery_alert=15
 lidar_timeout=5
 indoor_speed=0.5
+sara_note=tested lidar
